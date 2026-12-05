@@ -176,17 +176,17 @@ func TestNewUint256FromHex(t *testing.T) {
 			{
 				"missing 0x/0X prefix",
 				"0",
-				"invalid hexadecimal string: must have a 0x/0X prefix",
+				"invalid hexadecimal string: must have 0x/0X prefix",
 			},
 			{
 				"missing hexadecimal digits after 0x prefix",
 				"0x",
-				"invalid hexadecimal string: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid hexadecimal string: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"missing hexadecimal digits after 0X prefix",
 				"0X",
-				"invalid hexadecimal string: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid hexadecimal string: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"signed positive",
@@ -834,12 +834,12 @@ func TestUint256_UnmarshalText(t *testing.T) {
 			{
 				"string bytes: missing hexadecimal digits after 0x prefix",
 				[]byte("0x"),
-				"invalid string: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid string: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"string bytes: missing hexadecimal digits after 0X prefix",
 				[]byte("0X"),
-				"invalid string: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid string: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"hexadecimal string bytes: signed positive",
@@ -1059,12 +1059,12 @@ func TestUint256_JSONUnmarshaling(t *testing.T) {
 			{
 				"quoted string bytes: missing hexadecimal digits after 0x prefix",
 				[]byte(`"0x"`),
-				"invalid string: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid string: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"quoted string bytes: missing hexadecimal digits after 0X prefix",
 				[]byte(`"0X"`),
-				"invalid string: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid string: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"quoted hexadecimal string bytes: signed positive",
@@ -1304,12 +1304,12 @@ func TestUint256_YAMLUnmarshaling(t *testing.T) {
 			{
 				"quoted string bytes: missing hexadecimal digits after 0x prefix",
 				[]byte(`"0x"`),
-				"invalid node: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid node: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"quoted string bytes: missing hexadecimal digits after 0X prefix",
 				[]byte(`"0X"`),
-				"invalid node: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid node: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"quoted hexadecimal string bytes: signed positive",
@@ -1369,12 +1369,12 @@ func TestUint256_YAMLUnmarshaling(t *testing.T) {
 			{
 				"unquoted string bytes: missing hexadecimal digits after 0x prefix",
 				[]byte(`0x`),
-				"invalid node: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid node: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"unquoted string bytes: missing hexadecimal digits after 0X prefix",
 				[]byte(`0X`),
-				"invalid node: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid node: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"unquoted hexadecimal string bytes: signed positive",
@@ -1651,12 +1651,12 @@ func TestUint256_UnmarshalGQL(t *testing.T) {
 			{
 				"string: missing hexadecimal digits after 0x prefix",
 				"0x",
-				"invalid string input: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid string input: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"string: missing hexadecimal digits after 0X prefix",
 				"0X",
-				"invalid string input: must have hexadecimal digits after the 0x/0X prefix",
+				"invalid string input: must have hexadecimal digits after 0x/0X prefix",
 			},
 			{
 				"hexadecimal string: signed positive",
