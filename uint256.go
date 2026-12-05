@@ -129,10 +129,10 @@ func (x256 *Uint256) setHex(s string) error {
 		return errors.New("must not be empty")
 	}
 	if !strings.HasPrefix(s, "0x") && !strings.HasPrefix(s, "0X") {
-		return errors.New("must have a 0x/0X prefix")
+		return errors.New("must have 0x/0X prefix")
 	}
 	if s == "0x" || s == "0X" {
-		return errors.New("must have hexadecimal digits after the 0x/0X prefix")
+		return errors.New("must have hexadecimal digits after 0x/0X prefix")
 	}
 	if s[2] == '+' || s[2] == '-' {
 		return errors.New("must not be signed")
